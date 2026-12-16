@@ -27,11 +27,8 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Install HTML linter
-        run: npm install -g html-validate
-
-      - name: Check HTML
-        run: html-validate "*.html"
+      - name: Validate HTML
+        run: npx html-validate "**/*.html"
       
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
